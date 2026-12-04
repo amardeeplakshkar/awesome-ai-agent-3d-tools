@@ -1,2 +1,66 @@
-# awesome-ai-agent-3d-tools
+# 🧊 Awesome AI Agent 3D Tools
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
+
 A curated list of AI agent 3D tools - Forma, MCP for Blender, Meshy, text-to-cad and more 3D modelling, text-to-3D, CAD and MCP tools that let AI agents build 3D models.
+
+## Why This List
+
+AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 20 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Agent 3D Engines and CAD Skills
+- MCP Servers and Connectors
+- Text and Image to 3D Generators
+- Code CAD Libraries Agents Write
+- Contributing
+- License
+
+## Agent 3D Engines and CAD Skills
+
+| Tool | What it does |
+| --- | --- |
+| [Forma](https://github.com/wrong-nebula/forma) | Pure-Rust headless 3D modelling engine built for AI agents, with CLI and MCP entry points. |
+| [text-to-cad](https://github.com/earthtojake/text-to-cad) | Agent skills that generate 3D models and CAD parts as STEP, GLB and STL files. |
+| [forge3d](https://github.com/chaudharyvivek1/forge3d) | MCP server and agent skill for 3D model creation across several geometry engines. |
+| [Amagine3D](https://github.com/amagine-ai/Amagine3D) | Turns hardware requirements into editable 3D designs with STEP and STL output. |
+| [img2threejs](https://github.com/img2threejs/img2threejs) | Rebuilds an object from a reference image as a code-only procedural Three.js model. |
+
+## MCP Servers and Connectors
+
+| Tool | What it does |
+| --- | --- |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | MCP plugin that lets an AI assistant control Blender for 3D modelling and scenes. |
+| [Meshy MCP](https://github.com/meshy-dev/meshy-mcp-server) | MCP server for agents to create, manage and download Meshy 3D models and textures. |
+| [FreeCAD MCP](https://github.com/neka-nat/freecad-mcp) | MCP server to control FreeCAD from MCP clients and create or edit CAD models. |
+| [Autodesk Fusion Connector](https://claude.com/marketplace/connectors/autodesk-fusion) | Connector linking Claude to Fusion to create, modify and inspect CAD models. |
+| [SketchUp Connector](https://claude.com/marketplace/connectors/sketchup) | Trimble connector that turns a conversation into a 3D model for SketchUp. |
+| [Scenario Skills](https://github.com/scenario-labs/skills) | Agent skills that create 3D meshes and other assets through the Scenario MCP server. |
+
+## Text and Image to 3D Generators
+
+| Tool | What it does |
+| --- | --- |
+| [Meshy](https://www.meshy.ai/) | AI 3D model generator that creates 3D models from text and images. |
+| [Tripo](https://www.tripo3d.ai/) | AI 3D model generator that creates 3D models from text and images. |
+| [Hyper3D Rodin](https://hyper3d.ai/) | AI 3D model generator that creates detailed 3D assets from text and images. |
+| [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Open 3D generation system that turns images and text into textured 3D assets. |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Open image-to-3D model that generates textured 3D assets from a single image. |
+| [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) | Open model for fast 3D mesh reconstruction from a single image. |
+
+## Code CAD Libraries Agents Write
+
+| Tool | What it does |
+| --- | --- |
+| [CadQuery](https://github.com/CadQuery/cadquery) | Python parametric CAD scripting framework that exports STEP, STL and other formats. |
+| [build123d](https://github.com/gumyr/build123d) | Python parametric modelling framework for 2D and 3D CAD design. |
+| [OpenSCAD](https://github.com/openscad/openscad) | Script-based software for creating solid 3D CAD objects from code. |
+
+## Contributing
+
+Contributions are welcome. Please add one clean line per entry, use a real link that loads, and keep descriptions short. Use hyphen - instead of em dash. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[CC0-1.0](LICENSE)
