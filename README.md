@@ -1,12 +1,12 @@
 # 🧊 Awesome AI Agent 3D Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
 
 A curated list of AI agent 3D tools - Sculta, MCP for Blender, Meshy, text-to-cad and more 3D modelling, text-to-3D, CAD and MCP tools that let AI agents build 3D models.
 
 ## Why This List
 
-AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 23 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 24 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -40,6 +40,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [SketchUp Connector](https://claude.com/marketplace/connectors/sketchup) | Trimble connector that turns a conversation into a 3D model for SketchUp. |
 | [Scenario Skills](https://github.com/scenario-labs/skills) | Agent skills that create 3D meshes and other assets through the Scenario MCP server. |
 | [Mesh Editor](https://github.com/peer2p/mesheditor) | Free open-source 3D modeling studio with a live MCP server that lets agents drive the viewport |
+| [RobotCAD](https://github.com/drfenixion/freecad.robotcad) | FreeCAD robotics workbench with an AI generator and MCP agent that builds ROS2 robot description packages |
 
 ## Text and Image to 3D Generators
 
