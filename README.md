@@ -1,8 +1,8 @@
-# 🧊 Awesome AI Agent 3D Tools
+# 🧊 Awesome AI Agent 3D Tools - Text-to-3D, CAD and MCP Tools for AI Agents
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
 
-A curated list of AI agent 3D tools - Sculta, MCP for Blender, Meshy, text-to-cad and more 3D modelling, text-to-3D, CAD and MCP tools that let AI agents build 3D models.
+AI agent 3D tools: a curated list of 27 text-to-3D, CAD and MCP tools that let AI agents build 3D models - Sculta, MCP for Blender, Meshy, text-to-cad and more. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
@@ -14,6 +14,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 - MCP Servers and Connectors
 - Text and Image to 3D Generators
 - Code CAD Libraries Agents Write
+- Related Lists
 - Contributing
 - License
 
@@ -63,6 +64,19 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python parametric CAD scripting framework that exports STEP, STL and other formats. |
 | [build123d](https://github.com/gumyr/build123d) | Python parametric modelling framework for 2D and 3D CAD design. |
 | [OpenSCAD](https://github.com/openscad/openscad) | Script-based software for creating solid 3D CAD objects from code. |
+
+## Related Lists
+
+- [awesome-ai-game-agents](https://github.com/amardeeplakshkar/awesome-ai-game-agents) - AI game agents that build playable games from a prompt
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build and ship code
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Agent skills for Claude Code, Codex and Cursor
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - Browser tools and MCP servers for AI agents
+- [awesome-generative-ui-for-agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - Generative UI tools for AI agents
+- [awesome-ai-image-editing-tools](https://github.com/amardeeplakshkar/awesome-ai-image-editing-tools) - AI image editing models and tools
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - Tools that let coding agents make and edit videos
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - Control coding agents from your phone
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - Free AI tools that are not chatbots
 
 ## Contributing
 
