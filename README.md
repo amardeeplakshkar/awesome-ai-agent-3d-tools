@@ -1,12 +1,12 @@
 # 🧊 Awesome AI Agent 3D Tools - Text-to-3D, CAD and MCP Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
 
-AI agent 3D tools: a curated list of 29 text-to-3D, CAD and MCP tools that let AI agents build 3D models - Sculta, MCP for Blender, Meshy, text-to-cad and more. Entries are verified before listing, one clean line each.
+AI agent 3D tools: a curated list of 31 text-to-3D, CAD and MCP tools that let AI agents build 3D models - Sculta, MCP for Blender, Meshy, text-to-cad and more. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
-AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 29 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 31 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -28,10 +28,11 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Amagine3D](https://github.com/amagine-ai/Amagine3D) | Turns hardware requirements into editable 3D designs with STEP and STL output. |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Rebuilds an object from a reference image as a code-only procedural Three.js model. |
 | [CADground](https://cadground.ai/) | AI agent workspace that navigates point cloud and mesh scans to measure, inspect and reconstruct editable CAD as STEP or STL. |
-| [Aircad](https://aircad.com) | Browser CAD for 2D drafting and 3D solid modelling with an AI agent and MCP server, so external agents can draft edits you approve. |
+| [Aircad](https://aircad.com) | Browser CAD for 2D drafting and 3D solid modelling with an AI agent and MCP server, so external agents can drive it. |
 | [3DCraft](https://github.com/johancoppens/3dcraft) | Free open-source parametric CAD modeller built for AI agents, with checked commands, an MCP server and STEP and STL export. |
 | [Crucible](https://github.com/codepawl/crucible) | Free open-source realtime 3D engine for the web with an MCP server that lets agents build, review and render live scenes. |
 | [Zoo Design Studio](https://zoo.dev/zookeeper) | AI-native CAD platform with Zookeeper, a conversational agent that creates editable 3D models from one prompt. |
+| [Serpentine3D](https://github.com/chisomobanzi/Serpentine3D) | Free open-source NURBS surface modeller on OpenCASCADE with an assistant and MCP integration for AI agents. |
 
 ## MCP Servers and Connectors
 
@@ -47,6 +48,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Mesh Editor](https://github.com/peer2p/mesheditor) | Free open-source 3D modeling studio with a live MCP server that lets agents drive the viewport |
 | [RobotCAD](https://github.com/drfenixion/freecad.robotcad) | FreeCAD robotics workbench with an AI generator and MCP agent that builds ROS2 robot description packages |
 | [Tripo Studio MCP](https://github.com/Tripo-Developer/Tripo-Studio-MCP) | Official MCP server and skill that lets agents generate, refine, rig, animate and export Tripo 3D models. |
+| [Baku](https://github.com/anomalyco/baku) | Agent-first headless Blender with a warm daemon, CLI and MCP server that lets agents build and render scenes. |
 
 ## Text and Image to 3D Generators
 
@@ -55,7 +57,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Meshy](https://www.meshy.ai/) | AI 3D model generator that creates 3D models from text and images. |
 | [Tripo](https://www.tripo3d.ai/) | AI 3D model generator that creates 3D models from text and images. |
 | [Hyper3D Rodin](https://hyper3d.ai/) | AI 3D model generator that creates detailed 3D assets from text and images. |
-| [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Open 3D generation system that turns images and text into textured 3D assets. |
+| [Hunyuan3D-2](https://github.com/Tencent/Hunyuan3D-2) | Open 3D generation system that turns images and text into textured 3D assets. |
 | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Open image-to-3D model that generates textured 3D assets from a single image. |
 | [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) | Open model for fast 3D mesh reconstruction from a single image. |
 
