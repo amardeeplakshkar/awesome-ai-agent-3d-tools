@@ -28,7 +28,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Amagine3D](https://github.com/amagine-ai/Amagine3D) | Turns hardware requirements into editable 3D designs with STEP and STL output. |
 | [img2threejs](https://github.com/img2threejs/img2threejs) | Rebuilds an object from a reference image as a code-only procedural Three.js model. |
 | [CADground](https://cadground.ai/) | AI agent workspace that navigates point cloud and mesh scans to measure, inspect and reconstruct editable CAD as STEP or STL. |
-| [Aircad](https://aircad.com) | Browser CAD for 2D drafting and 3D solid modelling with an AI agent and MCP server, so external agents can drive it. |
+| [Aircad](https://aircad.com) | Browser CAD for 2D drafting and 3D solid modelling with an AI agent and MCP server, so external agents can draft edits you approve. |
 | [3DCraft](https://github.com/johancoppens/3dcraft) | Free open-source parametric CAD modeller built for AI agents, with checked commands, an MCP server and STEP and STL export. |
 | [Crucible](https://github.com/codepawl/crucible) | Free open-source realtime 3D engine for the web with an MCP server that lets agents build, review and render live scenes. |
 | [Zoo Design Studio](https://zoo.dev/zookeeper) | AI-native CAD platform with Zookeeper, a conversational agent that creates editable 3D models from one prompt. |
@@ -57,7 +57,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Meshy](https://www.meshy.ai/) | AI 3D model generator that creates 3D models from text and images. |
 | [Tripo](https://www.tripo3d.ai/) | AI 3D model generator that creates 3D models from text and images. |
 | [Hyper3D Rodin](https://hyper3d.ai/) | AI 3D model generator that creates detailed 3D assets from text and images. |
-| [Hunyuan3D-2](https://github.com/Tencent/Hunyuan3D-2) | Open 3D generation system that turns images and text into textured 3D assets. |
+| [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Open 3D generation system that turns images and text into textured 3D assets. |
 | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Open image-to-3D model that generates textured 3D assets from a single image. |
 | [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) | Open model for fast 3D mesh reconstruction from a single image. |
 
