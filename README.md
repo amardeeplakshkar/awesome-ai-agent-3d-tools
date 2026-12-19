@@ -1,12 +1,12 @@
 # 🧊 Awesome AI Agent 3D Tools - Text-to-3D, CAD and MCP Tools for AI Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-agent-3d-tools)
 
-AI agent 3D tools: a curated list of 33 text-to-3D, CAD and MCP tools that let AI agents build 3D models - Sculta, MCP for Blender, Meshy, text-to-cad and more. Entries are verified before listing, one clean line each.
+AI agent 3D tools: a curated list of 35 text-to-3D, CAD and MCP tools that let AI agents build 3D models - Sculta, MCP for Blender, Meshy, text-to-cad and more. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
-AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 33 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents can write code, but building a real 3D model takes a tool the agent can drive: a 3D engine, an MCP server, a text-to-3D generator, or a CAD library it can write code for. This list keeps it simple: 35 AI agent 3D tools, covering agent 3D engines and CAD skills, MCP servers and connectors, text and image to 3D generators, and code CAD libraries agents write. Research papers on 3D generation do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -34,6 +34,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [Zoo Design Studio](https://zoo.dev/zookeeper) | AI-native CAD platform with Zookeeper, a conversational agent that creates editable 3D models from one prompt. |
 | [Serpentine3D](https://github.com/chisomobanzi/Serpentine3D) | Free open-source NURBS surface modeller on OpenCASCADE with an assistant and MCP integration for AI agents. |
 | [viczx-sculpt](https://github.com/viczx1/viczx-sculpt) | Text-to-3D modelling engine for AI agents with an MCP server, no GPU needed, scripts become textured, rigged glTF models. |
+| [Ink Build](https://ink.build/) | Free open-source MIT CAD kernel with a built-in MCP server for Claude Code, Codex and Cursor, with simulation, checks and a 33,000-part catalog. |
 
 ## MCP Servers and Connectors
 
@@ -62,6 +63,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Open image-to-3D model that generates textured 3D assets from a single image. |
 | [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) | Open model for fast 3D mesh reconstruction from a single image. |
 | [Dust](https://huggingface.co/collections/Sandflow/dust) | Open-weight models that write editable 3D objects as Sand3D programs for Blender, from text or images - non-commercial licence. |
+| [Modly](https://github.com/lightningpixel/modly) | Free open-source desktop app that turns photos or text prompts into 3D meshes offline on your own GPU, with a CLI for agent-driven generation. |
 
 ## Code CAD Libraries Agents Write
 
