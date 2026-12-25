@@ -11,7 +11,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 ## Contents
 
 - [Agent 3D Engines and CAD Skills](#agent-3d-engines-and-cad-skills) (13)
-- [MCP Servers and Connectors](#mcp-servers-and-connectors) (11)
+- [MCP Servers and Connectors](#mcp-servers-and-connectors) (12)
 - [Text and Image to 3D Generators](#text-and-image-to-3d-generators) (9)
 - [Code CAD Libraries Agents Write](#code-cad-libraries-agents-write) (3)
 - [Related Lists](#related-lists)
