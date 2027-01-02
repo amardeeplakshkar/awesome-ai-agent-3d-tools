@@ -86,6 +86,7 @@ AI agents can write code, but building a real 3D model takes a tool the agent ca
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python parametric CAD scripting framework that exports STEP, STL and other formats. |
 | [build123d](https://github.com/gumyr/build123d) | Python parametric modelling framework for 2D and 3D CAD design. |
 | [OpenSCAD](https://github.com/openscad/openscad) | Script-based software for creating solid 3D CAD objects from code. |
+| [Arc](https://github.com/Archee-Studio/arc) | Text language for mechanical parts that checks units, fits and rules and exports drawings, STEP and STL, with a CLI and MCP server. |
 
 ## Related Lists
 
